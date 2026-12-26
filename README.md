@@ -49,7 +49,7 @@ My goal is to grow as a professional in the digital industry by combining creati
 
 - **GitHub:** [@ulindudissanayake](https://github.com/ulindudissanayake)
 - **Portfolio:** [ulindudissanayake.com](https://ulindudissanayake.com)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ulindudissanayake/)
 
 ---
 
