@@ -29,6 +29,21 @@ My goal is to grow as a professional in the digital industry by combining creati
 - **Graphic Design** – Creating visually engaging digital designs.
 - **Cybersecurity** – Developing an interest in cybersecurity fundamentals and security technologies.
 
+## Skills & Technologies
+
+### Web Design & Website Management
+- WordPress
+- Elementor
+- WooCommerce
+
+### UI/UX & Graphic Design
+- Figma
+- Canva
+
+### Photo Editing & Creative Tools
+- Adobe Photoshop
+- Adobe Lightroom
+
 ## Currently Learning
 
 - WordPress Website Design & Customization
