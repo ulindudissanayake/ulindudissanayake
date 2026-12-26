@@ -1,60 +1,145 @@
 
 <div align="center">
 
-# Ulindu Anuhas Dissanayake
+# ULINDU ANUHAS DISSANAYAKE
 
-### Aspiring Web Designer | WordPress | UI/UX Design | Graphic Design
+### Aspiring Cybersecurity Professional | Web Designer
 
-Creating meaningful digital experiences through thoughtful design, creativity, and continuous learning.
+**Cybersecurity • Ethical Hacking • Red Teaming • Web Design • UI/UX**
 
-[Portfolio](https://ulindudissanayake.com) · [GitHub](https://github.com/ulindudissanayake)
+<p>
+  <a href="https://github.com/ulindudissanayake">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-Hello! I'm **Ulindu Anuhas Dissanayake**, an aspiring Web Designer from Sri Lanka with an interest in creating modern, user-friendly, and visually engaging digital experiences.
+Hello! I'm **Ulindu Anuhas Dissanayake**, an aspiring technology professional from Sri Lanka with a strong interest in Cybersecurity, Web Design, and Digital Technology.
 
-I'm passionate about website design, WordPress customization, UI/UX design, and graphic design. I enjoy exploring creative ideas, learning new technologies, and continuously improving my skills.
+I'm passionate about understanding how technology works, exploring security concepts, and creating modern digital experiences.
 
-My goal is to grow as a professional in the digital industry by combining creativity, design thinking, and technology.
+My primary career ambition is to develop into a skilled **Cybersecurity Professional**, with a long-term interest in Ethical Hacking and Red Team Operations.
 
-## Professional Interests
+Alongside cybersecurity, I also explore Web Design, WordPress customization, UI/UX Design, and Graphic Design.
 
-- **Web Design** – Creating modern and user-friendly website experiences.
-- **WordPress** – Website design, customization, and website management.
-- **UI/UX Design** – Exploring user-centered design and intuitive interfaces.
-- **Graphic Design** – Creating visually engaging digital designs.
-- **Cybersecurity** – Developing an interest in cybersecurity fundamentals and security technologies.
+- 🔐 Primary Focus: Cybersecurity
+- 🎯 Career Goal: Ethical Hacking & Red Teaming
+- 🌐 Additional Focus: Web Design & WordPress
+- 🎨 Creative Interests: UI/UX & Graphic Design
+- 📚 Currently: Building my technical knowledge and practical skills
+- 🌍 Location: Sri Lanka 🇱🇰
 
-## Currently Learning
+---
+
+## 🔐 Cybersecurity
+
+I'm at the beginning of my cybersecurity journey, developing foundational knowledge and exploring different areas of information security.
+
+**Areas of Interest:**
+
+- Information Security
+- Ethical Hacking
+- Penetration Testing
+- Red Team Operations
+- Network Security
+- Linux & Security Fundamentals
+- Vulnerability Assessment
+
+**Learning Goals:**
+
+- Understand networking and operating systems.
+- Develop Linux command-line skills.
+- Learn cybersecurity fundamentals.
+- Explore penetration testing methodologies.
+- Practice security concepts in authorized lab environments.
+- Build practical cybersecurity projects.
+
+---
+
+## 🌐 Web & Creative Design
+
+Alongside my cybersecurity journey, I have a strong interest in digital design and website development.
+
+**Areas of Focus:**
 
 - WordPress Website Design & Customization
+- WooCommerce Website Management
 - UI/UX Design Principles
-- Web Design Fundamentals
 - Graphic Design
+- Modern Website Design
+
+---
+
+## 🛠️ Tools & Technologies
+
+**Currently Exploring**
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+*Tools and technologies are being explored as part of my ongoing learning journey.*
+
+---
+
+## 📚 Currently Learning
+
 - Cybersecurity Fundamentals
+- Networking Fundamentals
+- Linux & Command Line
+- Ethical Hacking Concepts
+- WordPress Website Customization
+- UI/UX Design Principles
 
-## My Goals
+---
 
-- Build a strong professional portfolio.
-- Develop practical skills through personal projects.
-- Create meaningful digital experiences.
-- Continuously explore new technologies and industry trends.
-- Grow professionally in the technology and design industry.
+## 🚀 Projects & Practical Work
 
-## Connect With Me
+I'm continuously working towards building practical projects that demonstrate my learning and technical development.
+
+Projects, experiments, and learning documentation will be showcased here as they develop.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ulindudissanayake&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ulindudissanayake&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=ulindudissanayake&theme=tokyonight&hide_border=true" height="165" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+I'm always interested in learning, sharing knowledge, and connecting with people in the technology and cybersecurity community.
 
 - **GitHub:** [@ulindudissanayake](https://github.com/ulindudissanayake)
-- **Portfolio:** [ulindudissanayake.com](https://ulindudissanayake.com)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ulindudissanayake/)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
 
 ---
 
 <div align="center">
 
-*Designing with purpose. Learning with passion. Growing with technology.*
+### "Learn Continuously. Think Critically. Build Securely."
+
+*Exploring technology today, building a better tomorrow.*
 
 </div>
