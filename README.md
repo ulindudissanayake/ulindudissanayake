@@ -31,6 +31,10 @@ My goal is to grow as a professional in the digital industry by combining creati
 
 ## Skills & Technologies
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=wordpress,figma,ps" />
+</p>
+
 ### Web Design & Website Management
 - WordPress
 - Elementor
@@ -61,6 +65,15 @@ My goal is to grow as a professional in the digital industry by combining creati
 - Grow professionally in the technology and design industry.
 
 ## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/ulindudissanayake">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ulindudissanayake/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 - **GitHub:** [@ulindudissanayake](https://github.com/ulindudissanayake)
 - **Portfolio:** [ulindudissanayake.com](https://ulindudissanayake.com)
