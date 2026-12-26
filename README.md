@@ -1,0 +1,60 @@
+
+<div align="center">
+
+# Ulindu Anuhas Dissanayake
+
+### Aspiring Web Designer | WordPress | UI/UX Design | Graphic Design
+
+Creating meaningful digital experiences through thoughtful design, creativity, and continuous learning.
+
+[Portfolio](https://ulindudissanayake.com) · [GitHub](https://github.com/ulindudissanayake)
+
+</div>
+
+---
+
+## About Me
+
+Hello! I'm **Ulindu Anuhas Dissanayake**, an aspiring Web Designer from Sri Lanka with an interest in creating modern, user-friendly, and visually engaging digital experiences.
+
+I'm passionate about website design, WordPress customization, UI/UX design, and graphic design. I enjoy exploring creative ideas, learning new technologies, and continuously improving my skills.
+
+My goal is to grow as a professional in the digital industry by combining creativity, design thinking, and technology.
+
+## Professional Interests
+
+- **Web Design** – Creating modern and user-friendly website experiences.
+- **WordPress** – Website design, customization, and website management.
+- **UI/UX Design** – Exploring user-centered design and intuitive interfaces.
+- **Graphic Design** – Creating visually engaging digital designs.
+- **Cybersecurity** – Developing an interest in cybersecurity fundamentals and security technologies.
+
+## Currently Learning
+
+- WordPress Website Design & Customization
+- UI/UX Design Principles
+- Web Design Fundamentals
+- Graphic Design
+- Cybersecurity Fundamentals
+
+## My Goals
+
+- Build a strong professional portfolio.
+- Develop practical skills through personal projects.
+- Create meaningful digital experiences.
+- Continuously explore new technologies and industry trends.
+- Grow professionally in the technology and design industry.
+
+## Connect With Me
+
+- **GitHub:** [@ulindudissanayake](https://github.com/ulindudissanayake)
+- **Portfolio:** [ulindudissanayake.com](https://ulindudissanayake.com)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
+
+---
+
+<div align="center">
+
+*Designing with purpose. Learning with passion. Growing with technology.*
+
+</div>
