@@ -66,6 +66,7 @@ My goal is to grow as a professional in the digital industry by combining creati
 
 ## Connect With Me
 
+
 <p align="center">
   <a href="https://github.com/ulindudissanayake">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -73,11 +74,19 @@ My goal is to grow as a professional in the digital industry by combining creati
   <a href="https://www.linkedin.com/in/ulindudissanayake/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="mailto:ulindu.dissanayake.lk@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://ulindudissanayake.com">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 - **GitHub:** [@ulindudissanayake](https://github.com/ulindudissanayake)
 - **Portfolio:** [ulindudissanayake.com](https://ulindudissanayake.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ulindudissanayake/)
+- **Email:** [ulindu.dissanayake.lk@gmail.com](mailto:ulindu.dissanayake.lk@gmail.com)
+
 
 ---
 
